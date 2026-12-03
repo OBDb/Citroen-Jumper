@@ -1,0 +1,24 @@
+command_id: DB33.0131
+test_cases:
+- expected_values:
+    CLR_DIST: 3881
+  response: |-
+    01311
+    18DAF1100441310F29
+- expected_values:
+    CLR_DIST: 4176
+  response: |-
+    01311
+    18DAF1100441311050
+- expected_values:
+    CLR_DIST: 3864
+  response: 18DAF1100441310F18
+- expected_values:
+    CLR_DIST: 4608
+  response: 18DAF1100441311200
+- expected_values:
+    CLR_DIST: 4863
+  response: 18DAF11004413112FF
+- expected_values:
+    CLR_DIST: 11016
+  response: 18DAF1100441312B08
